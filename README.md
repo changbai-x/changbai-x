@@ -4,7 +4,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,45:1e1b4b,100:312e81&height=190&section=header&text=%E9%95%BF%E7%99%BD%20%C2%B7%20ChangBai&fontSize=52&fontColor=f8fafc&animation=fadeIn&fontAlignY=38&desc=AI%20Workflows%20%E2%80%A2%20Productivity%20Tools%20%E2%80%A2%20Autonomous%20Systems&descAlignY=62&descSize=16" width="100%" alt="Header Banner" />
 
 <!-- Typing Subtitle -->
-<a href="https://github.com/changbai002222-alt">
+<a href="https://github.com/changbai-x">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3200&pause=1200&color=38BDF8&center=true&vCenter=true&width=720&lines=Building+AI+Agents+%26+High-Leverage+Productivity+Tools;%E7%94%A8+AI+%E4%B8%8E%E8%87%AA%E5%8A%A8%E5%8C%96%E5%B7%A5%E5%85%B7%E9%87%8D%E5%A1%91%E4%B8%AA%E4%BA%BA%E5%B7%A5%E4%BD%9C%E6%B5%81;Exploring+Autonomous+Driving+%26+Multi-Sensor+Fusion" alt="Typing SVG" />
 </a>
 
@@ -15,7 +15,7 @@
   <img src="https://img.shields.io/badge/Focus-AI%20%26%20Productivity-38bdf8?style=flat-square&logo=openai&logoColor=white" alt="Focus" />
   <img src="https://img.shields.io/badge/Domain-Autonomous%20Systems-6366f1?style=flat-square&logo=ros&logoColor=white" alt="Domain" />
   <img src="https://img.shields.io/badge/Workflow-Obsidian%20%2B%20CLI-8b5cf6?style=flat-square&logo=obsidian&logoColor=white" alt="Workflow" />
-  <img src="https://komarev.com/ghpvc/?username=changbai002222-alt&label=Profile%20Views&color=0ea5e9&style=flat-square" alt="Profile Views" />
+  <img src="https://komarev.com/ghpvc/?username=changbai-x&label=Profile%20Views&color=0ea5e9&style=flat-square" alt="Profile Views" />
 </p>
 
 </div>
@@ -62,19 +62,19 @@
 
 | 项目 · Project | 定位 · Description | 技术 · Stack |
 |---|---|---|
-| [**Paper-Echoes**](https://github.com/changbai002222-alt/Paper-Echoes) | 纸上回音 — 人工智能赛道参赛作品<br/>*AI competition project exploring intelligent document & knowledge interaction* | `AI` `Competition` |
-| [**vault-doctor**](https://github.com/changbai002222-alt/vault-doctor) | 专为 Obsidian 设计的知识库健康检查与维护插件<br/>*Automated health audit & maintenance utility for Obsidian vaults* | `Python` `Obsidian` |
-| [**BilibiliSort**](https://github.com/changbai002222-alt/BilibiliSort) | B 站收藏夹自动化整理与分类效率工具<br/>*Automated Bilibili favorites organizer & classification helper* | `Python` `Automation` |
-| [**a-share-strategy**](https://github.com/changbai002222-alt/a-share-strategy) | A 股量化策略研究与数据回测脚本集合<br/>*Quantitative A-share strategy research & backtesting toolkit* | `Python` `Quant` |
-| [**JIZURA**](https://github.com/changbai002222-alt/JIZURA) | 从歌词自动生成文字 PV 动画的浏览器应用<br/>*Browser app that automatically builds kinetic typography PV from lyrics* | `Web` `Creative` |
+| [**Paper-Echoes**](https://github.com/changbai-x/Paper-Echoes) | 纸上回音 — 人工智能赛道参赛作品<br/>*AI competition project exploring intelligent document & knowledge interaction* | `AI` `Competition` |
+| [**vault-doctor**](https://github.com/changbai-x/vault-doctor) | 专为 Obsidian 设计的知识库健康检查与维护插件<br/>*Automated health audit & maintenance utility for Obsidian vaults* | `Python` `Obsidian` |
+| [**BilibiliSort**](https://github.com/changbai-x/BilibiliSort) | B 站收藏夹自动化整理与分类效率工具<br/>*Automated Bilibili favorites organizer & classification helper* | `Python` `Automation` |
+| [**a-share-strategy**](https://github.com/changbai-x/a-share-strategy) | A 股量化策略研究与数据回测脚本集合<br/>*Quantitative A-share strategy research & backtesting toolkit* | `Python` `Quant` |
+| [**JIZURA**](https://github.com/changbai-x/JIZURA) | 从歌词自动生成文字 PV 动画的浏览器应用<br/>*Browser app that automatically builds kinetic typography PV from lyrics* | `Web` `Creative` |
 
 #### 🚘 智能驾驶与多传感器系统 · Autonomous Systems
 
 | 项目 · Project | 定位 · Description | 技术 · Stack |
 |---|---|---|
-| [**fastlivo2-tech-docs**](https://github.com/changbai002222-alt/fastlivo2-tech-docs) | FAST-LIVO2 多传感器融合里程计系统深度技术文档<br/>*In-depth technical documentation for FAST-LIVO2 multi-sensor fusion odometry* | `SLAM` `Sensor Fusion` |
-| [**Intelligent-Driving-Console**](https://github.com/changbai002222-alt/Intelligent-Driving-Console) | 面向实车调试的智能驾驶大车控制平台<br/>*Control console platform for intelligent driving vehicles* | `Python` `Control` |
-| [**Driverless-bicycle**](https://github.com/changbai002222-alt/Driverless-bicycle) | 无人驾驶自行车项目嵌入式与控制代码记录<br/>*Embedded control & engineering log for an autonomous bicycle* | `C` `Embedded` |
+| [**fastlivo2-tech-docs**](https://github.com/changbai-x/fastlivo2-tech-docs) | FAST-LIVO2 多传感器融合里程计系统深度技术文档<br/>*In-depth technical documentation for FAST-LIVO2 multi-sensor fusion odometry* | `SLAM` `Sensor Fusion` |
+| [**Intelligent-Driving-Console**](https://github.com/changbai-x/Intelligent-Driving-Console) | 面向实车调试的智能驾驶大车控制平台<br/>*Control console platform for intelligent driving vehicles* | `Python` `Control` |
+| [**Driverless-bicycle**](https://github.com/changbai-x/Driverless-bicycle) | 无人驾驶自行车项目嵌入式与控制代码记录<br/>*Embedded control & engineering log for an autonomous bicycle* | `C` `Embedded` |
 
 ---
 
@@ -85,21 +85,21 @@
 <table>
   <tr>
     <td align="center" width="52%">
-      <img src="https://github-readme-stats.vercel.app/api?username=changbai002222-alt&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=38bdf8&icon_color=818cf8&text_color=cbd5e1" width="100%" alt="GitHub Stats" />
+      <img src="https://github-readme-stats.vercel.app/api?username=changbai-x&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=38bdf8&icon_color=818cf8&text_color=cbd5e1" width="100%" alt="GitHub Stats" />
     </td>
     <td align="center" width="48%">
-      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=changbai002222-alt&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=38bdf8&text_color=cbd5e1" width="100%" alt="Top Languages" />
+      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=changbai-x&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=38bdf8&text_color=cbd5e1" width="100%" alt="Top Languages" />
     </td>
   </tr>
 </table>
 
 <br/>
 
-<img src="https://streak-stats.demolab.com?user=changbai002222-alt&theme=tokyonight&hide_border=true&background=0d1117&ring=38bdf8&fire=f97316&currStreakLabel=38bdf8" width="68%" alt="GitHub Streak" />
+<img src="https://streak-stats.demolab.com?user=changbai-x&theme=tokyonight&hide_border=true&background=0d1117&ring=38bdf8&fire=f97316&currStreakLabel=38bdf8" width="68%" alt="GitHub Streak" />
 
 <br/><br/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=changbai002222-alt&theme=tokyo-night&bg_color=0d1117&color=cbd5e1&line=38bdf8&point=818cf8&area=true&hide_border=true" width="96%" alt="Activity Graph" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=changbai-x&theme=tokyo-night&bg_color=0d1117&color=cbd5e1&line=38bdf8&point=818cf8&area=true&hide_border=true" width="96%" alt="Activity Graph" />
 
 </div>
 
