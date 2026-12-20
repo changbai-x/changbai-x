@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 14" width="960" height="14" fill="none">
+  <defs>
+    <linearGradient id="pulse-line" x1="0" y1="0" x2="100%" y2="0">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0"/>
+      <stop offset="45%" stop-color="#38bdf8" stop-opacity="0.9"/>
+      <stop offset="55%" stop-color="#a78bfa" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#2dd4bf" stop-opacity="0"/>
+      <animate attributeName="x1" values="-60%;100%" dur="4.8s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="0%;160%" dur="4.8s" repeatCount="indefinite"/>
+    </linearGradient>
+  </defs>
+  <line x1="0" y1="7" x2="960" y2="7" stroke="#64748b" stroke-opacity="0.22" stroke-width="1"/>
+  <line x1="0" y1="7" x2="960" y2="7" stroke="url(#pulse-line)" stroke-width="1.6"/>
+</svg>

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 148" width="460" height="148" fill="none">
+  <defs>
+    <linearGradient id="c2" x1="0" y1="0" x2="460" y2="148" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#110e1f"/>
+      <stop offset="100%" stop-color="#070810"/>
+    </linearGradient>
+    <radialGradient id="g2" cx="88%" cy="18%" r="55%">
+      <stop offset="0%" stop-color="#a78bfa" stop-opacity="0.26"/>
+      <stop offset="100%" stop-color="#070810" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="460" height="148" rx="14" fill="url(#c2)"/>
+  <rect width="460" height="148" rx="14" fill="url(#g2)"/>
+  <rect x="0.6" y="0.6" width="458.8" height="146.8" rx="13.4" stroke="#a78bfa" stroke-opacity="0.28"/>
+  <circle cx="28" cy="30" r="3" fill="#a78bfa"/>
+  <text x="40" y="34" fill="#c4b5fd" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" letter-spacing="1.4">STUDY · INTERACTIVE</text>
+  <text x="432" y="34" text-anchor="end" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">↗</text>
+  <text x="26" y="72" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="22" font-weight="600" letter-spacing="-0.4">obsidian-answer-check</text>
+  <text x="26" y="99" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, 'PingFang SC', sans-serif" font-size="13">在 Obsidian 笔记内直接作答，点击校验即时显示对错与解析</text>
+  <rect x="26" y="114" width="66" height="20" rx="5" fill="#131022" stroke="#a78bfa" stroke-opacity="0.35"/>
+  <text x="59" y="128" text-anchor="middle" fill="#c4b5fd" font-family="ui-monospace, Menlo, monospace" font-size="10">Obsidian</text>
+  <rect x="100" y="114" width="66" height="20" rx="5" fill="#131022" stroke="#38bdf8" stroke-opacity="0.35"/>
+  <text x="133" y="128" text-anchor="middle" fill="#7dd3fc" font-family="ui-monospace, Menlo, monospace" font-size="10">Learning</text>
+</svg>

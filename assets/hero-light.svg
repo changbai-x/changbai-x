@@ -1,45 +1,88 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 220" width="960" height="220" fill="none">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 300" width="960" height="300" fill="none">
   <defs>
-    <linearGradient id="bg-light" x1="0" y1="0" x2="960" y2="220" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#ffffff"/>
-      <stop offset="100%" stop-color="#f8fafc"/>
+    <linearGradient id="bg-l" x1="0" y1="0" x2="960" y2="300" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="55%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#f1f5f9"/>
     </linearGradient>
-    <radialGradient id="glow-light" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(760 40) rotate(135) scale(460 260)">
-      <stop offset="0%" stop-color="#0284c7" stop-opacity="0.09"/>
-      <stop offset="50%" stop-color="#4f46e5" stop-opacity="0.04"/>
+
+    <radialGradient id="aurora-la" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.24"/>
+      <stop offset="60%" stop-color="#0ea5e9" stop-opacity="0.06"/>
       <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
     </radialGradient>
-    <pattern id="grid-light" width="32" height="32" patternUnits="userSpaceOnUse">
-      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#0f172a" stroke-opacity="0.045" stroke-width="1"/>
-    </pattern>
-    <linearGradient id="accent-line-light" x1="0" y1="0" x2="120" y2="0" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#0284c7"/>
-      <stop offset="100%" stop-color="#6366f1" stop-opacity="0"/>
+
+    <radialGradient id="aurora-lb" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#8b5cf6" stop-opacity="0.20"/>
+      <stop offset="60%" stop-color="#6366f1" stop-opacity="0.05"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="shimmer-l" x1="0" y1="0" x2="100%" y2="0">
+      <stop offset="0%" stop-color="#0284c7" stop-opacity="0.15"/>
+      <stop offset="40%" stop-color="#0284c7" stop-opacity="1"/>
+      <stop offset="70%" stop-color="#6366f1" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#14b8a6" stop-opacity="0.15"/>
+      <animate attributeName="x1" values="-100%;100%" dur="4.2s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="0%;200%" dur="4.2s" repeatCount="indefinite"/>
     </linearGradient>
+
+    <pattern id="dot-l" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="0.9" fill="#0f172a" fill-opacity="0.10"/>
+    </pattern>
+
+    <clipPath id="clip-l">
+      <rect width="960" height="300" rx="18"/>
+    </clipPath>
   </defs>
 
-  <rect width="960" height="220" rx="14" fill="url(#bg-light)"/>
-  <rect width="960" height="220" rx="14" fill="url(#grid-light)"/>
-  <rect width="960" height="220" rx="14" fill="url(#glow-light)"/>
-  <rect x="0.5" y="0.5" width="959" height="219" rx="13.5" stroke="#0f172a" stroke-opacity="0.09"/>
+  <g clip-path="url(#clip-l)">
+    <rect width="960" height="300" fill="url(#bg-l)"/>
+    <ellipse cx="700" cy="110" rx="280" ry="180" fill="url(#aurora-la)">
+      <animate attributeName="cx" values="700;620;730;700" dur="14s" repeatCount="indefinite"/>
+    </ellipse>
+    <ellipse cx="800" cy="210" rx="260" ry="170" fill="url(#aurora-lb)">
+      <animate attributeName="cx" values="800;740;830;800" dur="16s" repeatCount="indefinite"/>
+    </ellipse>
+    <rect width="960" height="300" fill="url(#dot-l)"/>
 
-  <circle cx="48" cy="40" r="3.5" fill="#0284c7"/>
-  <text x="62" y="44" fill="#475569" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" letter-spacing="1.6">CHANGBAI-X / PROFILE</text>
-  <text x="912" y="44" text-anchor="end" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" letter-spacing="1.2">31.23°N · 121.47°E</text>
+    <g transform="translate(760, 152)">
+      <circle r="102" stroke="#0284c7" stroke-opacity="0.14" stroke-width="1" stroke-dasharray="3 7">
+        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="60s" repeatCount="indefinite"/>
+      </circle>
+      <g transform="rotate(-22)">
+        <ellipse rx="96" ry="34" stroke="#0284c7" stroke-opacity="0.45" stroke-width="1.2" fill="none"/>
+        <circle r="3.4" fill="#0284c7">
+          <animateMotion dur="9s" repeatCount="indefinite" path="M 96 0 A 96 34 0 1 0 -96 0 A 96 34 0 1 0 96 0"/>
+        </circle>
+      </g>
+      <g transform="rotate(34)">
+        <ellipse rx="82" ry="26" stroke="#6366f1" stroke-opacity="0.38" stroke-width="1" fill="none"/>
+        <circle r="2.8" fill="#6366f1">
+          <animateMotion dur="13s" repeatCount="indefinite" path="M -82 0 A 82 26 0 1 0 82 0 A 82 26 0 1 0 -82 0"/>
+        </circle>
+      </g>
+      <circle r="11" fill="#ffffff" stroke="#0284c7" stroke-opacity="0.6" stroke-width="1.2"/>
+      <circle r="4" fill="#0284c7"/>
+    </g>
 
-  <text x="48" y="122" fill="#0f172a" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="54" font-weight="600" letter-spacing="-1.8">长白</text>
-  <text x="176" y="122" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="28" font-weight="400">/</text>
-  <text x="202" y="120" fill="#334155" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="30" font-weight="400" letter-spacing="-0.6">changbai-x</text>
+    <g transform="translate(52, 46)">
+      <circle cx="5" cy="0" r="3.5" fill="#0d9488">
+        <animate attributeName="opacity" values="1;0.35;1" dur="2.2s" repeatCount="indefinite"/>
+      </circle>
+      <text x="19" y="4" fill="#475569" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" letter-spacing="1.8">BUILDING IN PUBLIC · SHANGHAI</text>
+    </g>
+    <text x="908" y="50" text-anchor="end" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" letter-spacing="1.2">31.23°N · 121.47°E</text>
 
-  <rect x="48" y="144" width="120" height="1.5" fill="url(#accent-line-light)"/>
+    <text x="52" y="148" fill="#0f172a" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, 'PingFang SC', sans-serif" font-size="68" font-weight="600" letter-spacing="-2">长白</text>
+    <text x="210" y="142" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="30">/</text>
+    <text x="236" y="142" fill="#334155" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="30" font-weight="400" letter-spacing="-0.5">changbai-x</text>
 
-  <text x="48" y="176" fill="#475569" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="15" font-weight="400" letter-spacing="0.2">AI Systems · Knowledge Engineering · Autonomous Vehicles</text>
-  <text x="912" y="176" text-anchor="end" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" letter-spacing="0.8">EST. 2026</text>
+    <rect x="52" y="170" width="280" height="2" rx="1" fill="url(#shimmer-l)"/>
 
-  <g opacity="0.24" stroke="#334155" stroke-width="1">
-    <circle cx="852" cy="108" r="44"/>
-    <circle cx="852" cy="108" r="24"/>
-    <line x1="794" y1="108" x2="910" y2="108"/>
-    <line x1="852" y1="50" x2="852" y2="166"/>
+    <text x="52" y="208" fill="#1e293b" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="16" font-weight="400" letter-spacing="0.2">AI Systems · Knowledge Engineering · Autonomous Vehicles</text>
+    <text x="52" y="236" fill="#64748b" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, 'PingFang SC', sans-serif" font-size="13.5" letter-spacing="0.4">打造与你并肩思考的本地工具、智能体工作流与无人系统。</text>
+    <text x="908" y="268" text-anchor="end" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" letter-spacing="1.4">EST. 2026 — CHANGBAI-X.GITHUB</text>
   </g>
+  <rect x="0.75" y="0.75" width="958.5" height="298.5" rx="17.25" stroke="#0f172a" stroke-opacity="0.10" stroke-width="1.2"/>
 </svg>

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 148" width="460" height="148" fill="none">
+  <defs>
+    <linearGradient id="c4" x1="0" y1="0" x2="460" y2="148" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#14110b"/>
+      <stop offset="100%" stop-color="#08090c"/>
+    </linearGradient>
+    <radialGradient id="g4" cx="88%" cy="18%" r="55%">
+      <stop offset="0%" stop-color="#f59e0b" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#08090c" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="460" height="148" rx="14" fill="url(#c4)"/>
+  <rect width="460" height="148" rx="14" fill="url(#g4)"/>
+  <rect x="0.6" y="0.6" width="458.8" height="146.8" rx="13.4" stroke="#f59e0b" stroke-opacity="0.26"/>
+  <circle cx="28" cy="30" r="3" fill="#f59e0b"/>
+  <text x="40" y="34" fill="#fcd34d" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" letter-spacing="1.4">ROBOTICS · SLAM</text>
+  <text x="432" y="34" text-anchor="end" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">↗</text>
+  <text x="26" y="72" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="22" font-weight="600" letter-spacing="-0.4">fastlivo2-tech-docs</text>
+  <text x="26" y="99" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, 'PingFang SC', sans-serif" font-size="13">FAST-LIVO2 多传感器融合里程计系统深度技术文档</text>
+  <rect x="26" y="114" width="50" height="20" rx="5" fill="#1a160f" stroke="#f59e0b" stroke-opacity="0.35"/>
+  <text x="51" y="128" text-anchor="middle" fill="#fcd34d" font-family="ui-monospace, Menlo, monospace" font-size="10">SLAM</text>
+  <rect x="84" y="114" width="96" height="20" rx="5" fill="#1a160f" stroke="#94a3b8" stroke-opacity="0.3"/>
+  <text x="132" y="128" text-anchor="middle" fill="#cbd5e1" font-family="ui-monospace, Menlo, monospace" font-size="10">Sensor Fusion</text>
+</svg>
