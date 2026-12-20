@@ -12,6 +12,10 @@
 
 <br/>
 
+<img src="./assets/about-panel.svg" width="100%" alt="About changbai-x" />
+
+<br/><br/>
+
 ### `SELECTED WORKS`
 
 <table>
